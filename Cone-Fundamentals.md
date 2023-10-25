@@ -10,6 +10,8 @@ In addition to the computational methods, the repository includes historical dat
 
 The analysis scripts contain many details and specific calculations.  In the fullness of time, we expect to write more detail in this wiki page and to incorporate the ideas and historical data in the next edition of Wandell's book, Foundations of Vision.  Which will be online as a WordPress site in addition to a PDF book.
 
+# Citations
+
 @ARTICLE{Maxwell1860-xg,
   title     = "{IV}. On the theory of compound colours, and the relations of
                the colours of the spectrum",
@@ -24,8 +26,6 @@ The analysis scripts contain many details and specific calculations.  In the ful
   url       = "https://doi.org/10.1098/rstl.1860.0005",
   language  = "en"
 }
-
-and from W.D. Wright's dichromatic color matching measurements
 
 @ARTICLE{Wright1952-du,
   title    = "The characteristics of tritanopia",
