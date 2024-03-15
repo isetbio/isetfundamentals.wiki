@@ -26,7 +26,7 @@ wavelengths, as well as show the comparison with the current CIE cone fundamenta
 The Wright dichromatic color matching functions (solid) compared with a linear transformation of the CIE cone fundamentals (dotted). The protan and deutan functions were converted to digital form from figures in Wright’s book [37]. The tritanopic data were provided as tables [38]; notice that the wavelength range for the tritanopes is narrower. The original deutan data have an implausible short-wavelength
 color matching function (gray dashed curves). The estimates in Figure 4 were made substituting the protan blue primary for the deutan (corrected). For both of these dichromats the short-wavelength primary should be dominated by the common S-cone. 
 
-[**Figure 4**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig04ConeEstimates/fig04ConeEstimates.html
+[**Figure 4**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig04ConeEstimates/fig04ConeEstimates.html)
 Cone fundamentals derived from the Wright and Pitt dichromatic color matching functions. The top row compares the better of the two estimated fundamentals (dark, x𝑝 solution) with the CIE cone fundamentals (gray) [12]. The estimates are calculated from the modified Wright data (Figure 3). The bottom row shows the log10 difference between the curves for CIE values greater than 0.05 (peak = 1).
 
 # Computation notes
