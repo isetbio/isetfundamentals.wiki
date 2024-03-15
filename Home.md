@@ -18,6 +18,8 @@ Koh did a very nice project at Stanford (Psych 221, Image Systems Engineering, W
 # Figures
 
 [**Figure 1**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig01Maxwell/fig01MaxwellCMF2CIE.html)
+Fig. 1. The color matching data reported by Maxwell [1]. The solid curves are the CIE (1931) tristimulus color matching functions. The dashed curves are the current CIE cone fundamentals [11, 12] linearly transformed to match the CIE 1931 functions. The points are color matching functions measured by Maxwell in two observers (J,squares; K,circles), also linearly transformed to match the CIE 1931 functions. The general agreement between Maxwell’s data and the CIE curves was pointed out by Judd, who provided a conversion of Maxwell’s wavelength units (Paris inches) to nanometers [6]. Here we include a small (10 nm shift) correction to Judd’s estimate of the Maxwell’s
+wavelengths, as well as show the comparison with the current CIE cone fundamentals. 
 
 # Computation notes
 In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  If you are in need of these data for your own purposes, let us know.  We can help you understand the data we stored here.  Perhaps the files are self-explanatory, but life is complicated and we are glad to try to help.
