@@ -21,6 +21,12 @@ Click on the link to see the code for the figure.
 The color matching data reported by Maxwell [1]. The solid curves are the CIE (1931) tristimulus color matching functions. The dashed curves are the current CIE cone fundamentals [11, 12] linearly transformed to match the CIE 1931 functions. The points are color matching functions measured by Maxwell in two observers (J,squares; K,circles), also linearly transformed to match the CIE 1931 functions. The general agreement between Maxwell’s data and the CIE curves was pointed out by Judd, who provided a conversion of Maxwell’s wavelength units (Paris inches) to nanometers [6]. Here we include a small (10 nm shift) correction to Judd’s estimate of the Maxwell’s
 wavelengths, as well as show the comparison with the current CIE cone fundamentals. 
 
+
+[**Figure 3**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig01Maxwell/fig01MaxwellCMF2CIE.html). 
+The Wright dichromatic color matching functions (solid) compared with a linear transformation of the CIE cone fundamentals (dotted). The protan and deutan functions were converted to digital form from figures in Wright’s book [37]. The tritanopic data were provided as tables [38]; notice that the wavelength range for the tritanopes is narrower. The original deutan data have an implausible short-wavelength
+color matching function (gray dashed curves). The estimates in Figure 4 were made substituting the protan blue primary for the deutan (corrected). For both of these dichromats the short-wavelength primary should be dominated by the common S-cone. 
+
+
 # Computation notes
 In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  If you are in need of these data for your own purposes, let us know.  We can help you understand the data we stored here.  Perhaps the files are self-explanatory, but life is complicated and we are glad to try to help.
 
