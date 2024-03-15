@@ -1,21 +1,19 @@
-# The ISETFundamentals repository 
-
-The scripts in this repository implement the calculations described by Brian, David and Thomas for a paper in submission
-
-## Deriving the cone fundamentals: a subspace intersection method
+# Deriving the cone fundamentals: a subspace intersection method
 
 **Abstract**
 Two ideas, proposed by Thomas Young and James Clerk Maxwell, form the foundations of color science: (1) Three types of retinal receptors encode light under daytime conditions, and (2) color matching experiments establish the critical spectral properties of this encoding. Experimental quantification of these ideas are used in international color standards. But, for many years the field did not reach consensus on the spectral properties of the biological substrate of color matching: the sensitivity of the in situ cones (cone fundamentals). By combining auxiliary data (thresholds, inert pigment analyses), complex calculations, and color matching from genetically analyzed dichromats, the human cone fundamentals have now been standardized.
 
 Here we describe a new computational method to estimate the cone fundamentals using only color matching from dichromatic observers. We show that it is not necessary to include data from trichromatic observers in the analysis or to know the primary lights used in the matching experiments. Remarkably, it is even possible to estimate the fundamentals by combining data from experiments using different, unknown primaries. We then suggest how the new method may be applied to color management in modern image systems.
 
-# Related web site about the Maxwell color matching experiments
+# Koh Terai web site about the Maxwell color matching experiments
 
 [Maxwell experiments by Koh Terai](https://maxwell-color-experiment.vercel.app/)
 
 Koh did a very nice project at Stanford (Psych 221, Image Systems Engineering, Wandell-Farrell-Cardinal, 2023) laying out the ideas of Maxwell's experimental apparatus and his measurements.  The beauty of Maxwell's work is very clearly explained in Koh's excellent page.
 
 # Figures
+
+This repository depends in ISETCam.  Please download that repository and this one, place both on your path, to run this code.
 
 Click on the link to see the code for the figure.
 
