@@ -1,12 +1,21 @@
 # The ISETFundamentals repository 
 
-The scripts in this repository implement the calculations described by Brian, David and Thomas for a paper in preparation
+The scripts in this repository implement the calculations described by Brian, David and Thomas for a paper in submission
 
     "Color matching and the cone fundamentals"
 
-That paper describes how one can derive the cone fundamentals from the dichromatic color matching functions, without reliance on auxiliary data (e.g., spectral sensitivity curves) or templates of the cone spectral sensitivity. The methods used to derive the cone fundamentals also have application to certain problems in modern image systems engineering.  These will be described in the paper, as well.
+**Abstract**
+Two ideas, proposed by Thomas Young and James Clerk Maxwell, form the foundations of color science: (1) Three types of retinal receptors encode light under daytime conditions, and (2) color matching experiments establish the critical spectral properties of this encoding. Experimental quantification of these ideas are used in international color standards. But, for many years the field did not reach consensus on the spectral properties of the biological substrate of color matching: the sensitivity of the in situ cones (cone fundamentals). By combining auxiliary data (thresholds, inert pigment analyses), complex calculations, and color matching from genetically analyzed dichromats, the human cone fundamentals have now been standardized.
 
-In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  If you are in need of these data for your own purposes, let us know.  We can help you understand the data we stored here.  Perhaps self-explanatory, but life is complicated.
+Here we describe a new computational method to estimate the cone fundamentals using only color matching from dichromatic observers. We show that it is not necessary to include data from trichromatic observers in the analysis or to know the primary lights used in the matching experiments. Remarkably, it is even possible to estimate the fundamentals by combining data from experiments using different, unknown primaries. We then suggest how the new method may be applied to color management in modern image systems.
+
+# Notes
+
+In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  If you are in need of these data for your own purposes, let us know.  We can help you understand the data we stored here.  Perhaps the files are self-explanatory, but life is complicated and we are glad to try to help.
+
+The repository has separate scripts for the figures in the paper.  These are fairly clearly labeled.
+
+The repository also has additional scripts that we used as we explored the ideas.  We tried to comment them, but sometimes they were just exploratory.
 
 The analysis scripts contain many details and specific calculations.  In the fullness of time, we expect to write more detail in this wiki page and to incorporate the ideas and historical data in the next edition of Wandell's book, Foundations of Vision.  Which will be online as a WordPress site in addition to a PDF book.
 
