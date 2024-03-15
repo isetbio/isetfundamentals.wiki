@@ -15,6 +15,10 @@ Here we describe a new computational method to estimate the cone fundamentals us
 
 Koh did a very nice project at Stanford (Psych 221, Image Systems Engineering, Wandell-Farrell-Cardinal, 2023) laying out the ideas of Maxwell's experimental apparatus and his measurements.  The beauty of Maxwell's work is very clearly explained in Koh's excellent page.
 
+# Figures
+
+[**Figure 1**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig01Maxwell/fig01MaxwellCMF2CIE.html)
+
 # Computation notes
 In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  If you are in need of these data for your own purposes, let us know.  We can help you understand the data we stored here.  Perhaps the files are self-explanatory, but life is complicated and we are glad to try to help.
 
