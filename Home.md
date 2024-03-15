@@ -11,7 +11,8 @@ Here we describe a new computational method to estimate the cone fundamentals us
 
 # Related web site about the Maxwell color matching experiments
 
-[Maxwell experiments by Koh Terai])https://maxwell-color-experiment.vercel.app/)
+[Maxwell experiments by Koh Terai](https://maxwell-color-experiment.vercel.app/)
+
 Koh did a very nice project at Stanford (Psych 221) laying out the ideas of Maxwell's experimental apparatus and his measurements.  The beauty of Maxwell's work is very clearly and nicely expressed in Koh's excellent page.
 
 # Computation notes
