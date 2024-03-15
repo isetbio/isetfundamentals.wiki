@@ -9,8 +9,12 @@ Two ideas, proposed by Thomas Young and James Clerk Maxwell, form the foundation
 
 Here we describe a new computational method to estimate the cone fundamentals using only color matching from dichromatic observers. We show that it is not necessary to include data from trichromatic observers in the analysis or to know the primary lights used in the matching experiments. Remarkably, it is even possible to estimate the fundamentals by combining data from experiments using different, unknown primaries. We then suggest how the new method may be applied to color management in modern image systems.
 
-# Notes
+# Related web site about the Maxwell color matching experiments
 
+[Maxwell experiments by Koh Terai])https://maxwell-color-experiment.vercel.app/)
+Koh did a very nice project at Stanford (Psych 221) laying out the ideas of Maxwell's experimental apparatus and his measurements.  The beauty of Maxwell's work is very clearly and nicely expressed in Koh's excellent page.
+
+# Computation notes
 In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  If you are in need of these data for your own purposes, let us know.  We can help you understand the data we stored here.  Perhaps the files are self-explanatory, but life is complicated and we are glad to try to help.
 
 The repository has separate scripts for the figures in the paper.  These are fairly clearly labeled.
