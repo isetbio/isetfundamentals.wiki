@@ -13,7 +13,7 @@ Koh did a very nice project at Stanford (Psych 221, Image Systems Engineering, W
 
 # Figures
 
-This repository depends on ISETCam.  Please download that repository and this one, place both on your path, to run this code.  If you are interested in modeling the human visual system, you might try ISETBio, as well.
+This repository depends on [ISETCam](https://github.com/ISET/isetcam/wiki).  To run this code, please download that repository and this one, place both on your path.  If you are interested in modeling the human visual system, you might try ISETBio, as well.
 
 Click on the link to see the code for the figure.
 
