@@ -34,16 +34,8 @@ color matching function (gray dashed curves). The estimates in Figure 4 were mad
 [**Figure 4**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig04ConeEstimates/fig04ConeEstimates.html)
 Cone fundamentals derived from the Wright and Pitt dichromatic color matching functions. The top row compares the better of the two estimated fundamentals (dark, x𝑝 solution) with the CIE cone fundamentals (gray) [12]. The estimates are calculated from the modified Wright data (Figure 3). The bottom row shows the log10 difference between the curves for CIE values greater than 0.05 (peak = 1).
 
-# Computation notes
-In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  These are in the 'data' directory.  We have put the data both in spreadsheet format, mat-files, and CSV files. At the Referees' request we placed these files on the Stanford Digital Repository as well.
+### Conceptual figures
 
-The repository also has additional scripts that we used as we explored the ideas.  We particularly draw your attention to the calculation of the Maxwell CMFs directly from the matching data to white.  This calculation was interesting to us because it uses modern methods that could be used even if we do not have special experimental considerations that Maxwell applied for selecting wavelengths. 
- 
-[**Figure Direct White**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig01Maxwell/maxwellMatchWhite.html)
-
-The analysis scripts contain many details and specific calculations.  In the fullness of time, we expect to write more detail in this wiki page and to incorporate the ideas and historical data in the next edition of Wandell's book, Foundations of Vision.  Which will be online as a WordPress site in addition to a PDF book.
-
-Illustrations
 <div style="text-align: center;">
 <img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="500" />
 </div>
@@ -55,6 +47,14 @@ Illustrations
 
 
 
+# Computation notes
+In addition to the computational methods, the repository includes historical data from James Clerk Maxwell's and W.D. Wright (references below).  These are in the 'data' directory.  We have put the data both in spreadsheet format, mat-files, and CSV files. At the Referees' request we placed these files on the Stanford Digital Repository as well.
+
+The repository also has additional scripts that we used as we explored the ideas.  We particularly draw your attention to the calculation of the Maxwell CMFs directly from the matching data to white.  This calculation was interesting to us because it uses modern methods that could be used even if we do not have special experimental considerations that Maxwell applied for selecting wavelengths. 
+ 
+[**Figure Direct White**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig01Maxwell/maxwellMatchWhite.html)
+
+The analysis scripts contain many details and specific calculations.  In the fullness of time, we expect to write more detail in this wiki page and to incorporate the ideas and historical data in the next edition of Wandell's book, Foundations of Vision.  Which will be online as a WordPress site in addition to a PDF book.
 
 # Citations
 
