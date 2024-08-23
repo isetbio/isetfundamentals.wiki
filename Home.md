@@ -45,9 +45,9 @@ The analysis scripts contain many details and specific calculations.  In the ful
 
 Illustrations
 
-<img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="200" />
+<img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="500" />
 
-<img src="https://github.com/user-attachments/assets/fbdcf61c-bfba-4789-bd64-8aaae17ea0dd" width="200" />
+<img src="https://github.com/user-attachments/assets/fbdcf61c-bfba-4789-bd64-8aaae17ea0dd" width="500" />
 
 
 # Citations
