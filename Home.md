@@ -13,6 +13,8 @@ Koh did a very nice project at Stanford (Psych 221, Image Systems Engineering, W
 
 # Figures
 
+### Computational
+
 This repository depends on [ISETCam](https://github.com/ISET/isetcam/wiki).  To run this code, please download that repository and this one and place both on your path.  If you are interested in modeling the human visual system, you might try ISETBio, as well.
 
 Click on the link to see the code for the figure.
@@ -34,17 +36,16 @@ color matching function (gray dashed curves). The estimates in Figure 4 were mad
 [**Figure 4**](https://htmlpreview.github.io/?https://github.com/ISETBIO/isetfundamentals/blob/master/fig04ConeEstimates/fig04ConeEstimates.html)
 Cone fundamentals derived from the Wright and Pitt dichromatic color matching functions. The top row compares the better of the two estimated fundamentals (dark, x𝑝 solution) with the CIE cone fundamentals (gray) [12]. The estimates are calculated from the modified Wright data (Figure 3). The bottom row shows the log10 difference between the curves for CIE values greater than 0.05 (peak = 1).
 
-### Conceptual figures
+### Conceptual
 
-<div style="text-align: center;">
+**Figure 2**
+
 <img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="700" />
-</div>
 
-
-<div style="text-align: center;">
+**Figure 5**
+<center>
 <img src="https://github.com/user-attachments/assets/fbdcf61c-bfba-4789-bd64-8aaae17ea0dd" width="700" />
-</div>
-
+</center>
 
 
 # Computation notes
