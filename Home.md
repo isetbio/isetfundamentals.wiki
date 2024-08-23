@@ -43,6 +43,13 @@ The repository also has additional scripts that we used as we explored the ideas
 
 The analysis scripts contain many details and specific calculations.  In the fullness of time, we expect to write more detail in this wiki page and to incorporate the ideas and historical data in the next edition of Wandell's book, Foundations of Vision.  Which will be online as a WordPress site in addition to a PDF book.
 
+Illustrations
+
+<img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="200" />
+
+<img src="https://github.com/user-attachments/assets/fbdcf61c-bfba-4789-bd64-8aaae17ea0dd" width="200" />
+
+
 # Citations
 
 @ARTICLE{Maxwell1860-xg,
