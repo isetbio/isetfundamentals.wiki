@@ -37,12 +37,12 @@ Cone fundamentals derived from the Wright and Pitt dichromatic color matching fu
 ### Conceptual figures
 
 <div style="text-align: center;">
-<img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="500" />
+<img src="https://github.com/user-attachments/assets/6995c383-6110-4a5f-b7fd-5d826022bf2a" width="700" />
 </div>
 
 
 <div style="text-align: center;">
-<img src="https://github.com/user-attachments/assets/fbdcf61c-bfba-4789-bd64-8aaae17ea0dd" width="500" />
+<img src="https://github.com/user-attachments/assets/fbdcf61c-bfba-4789-bd64-8aaae17ea0dd" width="700" />
 </div>
 
 
