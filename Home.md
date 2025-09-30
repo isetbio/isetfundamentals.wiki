@@ -1,4 +1,4 @@
-# Deriving the cone fundamentals: a subspace intersection method
+# [Deriving the cone fundamentals: a subspace intersection method](https://royalsocietypublishing.org/doi/pdf/10.1098/rspb.2024.0347)
 
 **Abstract**
 Two ideas, proposed by Thomas Young and James Clerk Maxwell, form the foundations of color science: (1) Three types of retinal receptors encode light under daytime conditions, and (2) color matching experiments establish the critical spectral properties of this encoding. Experimental quantification of these ideas are used in international color standards. But, for many years the field did not reach consensus on the spectral properties of the biological substrate of color matching: the sensitivity of the in situ cones (cone fundamentals). By combining auxiliary data (thresholds, inert pigment analyses), complex calculations, and color matching from genetically analyzed dichromats, the human cone fundamentals have now been standardized.
